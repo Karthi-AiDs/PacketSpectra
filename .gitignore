@@ -1,0 +1,8 @@
+/build/
+__pycache__/
+*.pyc
+/results/*
+!/results/.gitkeep
+/data/*
+!/data/.gitkeep
+*.zip
